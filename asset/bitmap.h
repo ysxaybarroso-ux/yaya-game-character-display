@@ -5,87 +5,38 @@
 #define BITMAPS_H
 
 #include <Arduino.h>
-
-extern const uint8_t epd_bitmap_attack_right_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame6[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame7[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame8[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_right_player_frame9[] PROGMEM;
-
-
-extern const uint8_t epd_bitmap_attack_left_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame6[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame7[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame8[] PROGMEM;
-extern const uint8_t epd_bitmap_attack_left_player_frame9[] PROGMEM;
-
-
-extern const uint8_t epd_bitmap_dash_right_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_right_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_right_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_right_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_right_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_right_player_frame6[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_right_player_frame7[] PROGMEM;
-
-extern const uint8_t epd_bitmap_dash_left_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_left_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_left_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_left_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_left_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_left_player_frame6[] PROGMEM;
-extern const uint8_t epd_bitmap_dash_left_player_frame7[] PROGMEM;
-
-extern const uint8_t epd_bitmap_idle_back_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_back_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_back_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_back_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_back_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_back_player_frame6[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_back_player_frame7[] PROGMEM;
-
-extern const uint8_t epd_bitmap_idle_front_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_front_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_front_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_front_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_front_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_front_player_frame6[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_front_player_frame7[] PROGMEM;
-
-extern const uint8_t epd_bitmap_idle_left_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_left_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_left_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_left_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_left_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_left_player_frame6[] PROGMEM;
-
-extern const uint8_t epd_bitmap_idle_right_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_right_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_right_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_right_player_frame4[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_right_player_frame5[] PROGMEM;
-extern const uint8_t epd_bitmap_idle_right_player_frame6[] PROGMEM;
-
-extern const uint8_t epd_bitmap_walk_right_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_walk_right_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_walk_right_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_walk_right_player_frame4[] PROGMEM;
-
-extern const uint8_t epd_bitmap_walk_left_player_frame1[] PROGMEM;
-extern const uint8_t epd_bitmap_walk_left_player_frame2[] PROGMEM;
-extern const uint8_t epd_bitmap_walk_left_player_frame3[] PROGMEM;
-extern const uint8_t epd_bitmap_walk_left_player_frame4[] PROGMEM;
+#include <vector>
 
 // Tableau frames
-extern const uint8_t* animation_frames[];
-extern const int frame_count;
+extern const uint8_t* const walk_left_player_frames[];
+extern const int walk_left_frame_count;
+
+extern const uint8_t* const walk_right_player_frames[];
+extern const int walk_right_frame_count;
+
+
+extern const  uint8_t* const attack_left_player_frames[];
+extern const int attack_left_frame_count;
+
+extern const uint8_t* const attack_right_player_frames[];
+extern const int attack_right_frame_count;
+
+extern const uint8_t* const dash_right_player_frames[];
+extern const int dash_right_frame_count;
+
+extern const uint8_t* const dash_left_player_frames[];
+extern const int dash_left_frame_count;
+
+extern const uint8_t* const idle_back_player_frames[];
+extern const int idle_back_frame_count;
+
+extern const uint8_t* const idle_front_player_frames[];
+extern const int idle_front_frame_count;
+
+extern const uint8_t* const idle_left_player_frames[];
+extern const int idle_left_frame_count;
+
+extern const uint8_t* const idle_right_player_frames[];
+extern const int idle_right_frame_count;
 
 #endif  // BITMAPS_H

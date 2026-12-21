@@ -26,8 +26,8 @@ const uint8_t epd_bitmap_walk_right_player_frame2 [] = {
 	0x00, 0x1f, 0xe0, 0x00, 0x00, 0x1f, 0xe0, 0x00, 0x00, 0x3f, 0xf0, 0x00, 0x00, 0x3f, 0xf0, 0x00
 };
 
-const uint8_t* animation_frames[] = {
+const uint8_t* const walk_right_player_frames[] = {
   epd_bitmap_walk_right_player_frame1,
   epd_bitmap_walk_right_player_frame2,
 };
-const int frame_count = 2;
+const int walk_right_frame_count = 2;

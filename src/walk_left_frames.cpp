@@ -31,10 +31,10 @@ const uint8_t epd_bitmap_walk_left_player_frame2 [] = {
 
 
 // Tableau  frames 
-const uint8_t* animation_frames[] = {
+const uint8_t* const walk_left_player_frames[] = {
   epd_bitmap_walk_left_player_frame1,
   epd_bitmap_walk_left_player_frame2,
 };
 
-const int frame_count = 2;
+const int walk_left_frame_count = 2;
 
